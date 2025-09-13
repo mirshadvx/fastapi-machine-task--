@@ -1,0 +1,14 @@
+FastAPI
+SQLAlchemy
+alembic
+pydantic
+uvicorn
+python-jose
+passlib[bcrypt]
+httpx
+databases
+asyncpg
+
+[alembic]
+script_location = alembic
+sqlalchemy.url = postgresql+asyncpg://postgres:mnbmnb@localhost:5432/cmsdb
